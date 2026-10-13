@@ -1,4 +1,5 @@
 <?php
+
 declare(strict_types=1);
 
 namespace Survos\Lingua\Contracts\Dto;
@@ -12,7 +13,7 @@ final class BatchResponse
 {
     /**
      * @param list<array<string,mixed>> $items
-     * @param list<string> $missing
+     * @param list<string>              $missing
      */
     public function __construct(
         public string $status = 'ok', // ok|queued|error
@@ -20,5 +21,6 @@ final class BatchResponse
         public array $items = [],
         public array $missing = [],
         public ?string $jobId = null,
-    ) {}
+    ) {
+    }
 }

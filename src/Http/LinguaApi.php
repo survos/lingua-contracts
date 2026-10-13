@@ -1,4 +1,5 @@
 <?php
+
 declare(strict_types=1);
 
 namespace Survos\Lingua\Contracts\Http;
@@ -20,12 +21,14 @@ namespace Survos\Lingua\Contracts\Http;
 final class LinguaApi
 {
     public const ROUTE_BATCH = '/batch-translate';
-    public const ROUTE_PULL  = '/babel/pull';
+    public const ROUTE_PULL = '/babel/pull';
 
     public const HEADER_API_KEY = 'X-Api-Key';
 
     public const PARAM_LOCALE = 'locale';
     public const PARAM_ENGINE = 'engine';
 
-    private function __construct() {}
+    private function __construct()
+    {
+    }
 }

@@ -1,4 +1,5 @@
 <?php
+
 declare(strict_types=1);
 
 namespace Survos\Lingua\Contracts\Attribute;
@@ -19,5 +20,6 @@ final class Translatable
     public function __construct(
         /** Optional disambiguator when identical text means different things in different contexts. */
         public ?string $context = null,
-    ) {}
+    ) {
+    }
 }

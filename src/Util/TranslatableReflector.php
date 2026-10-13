@@ -1,4 +1,5 @@
 <?php
+
 declare(strict_types=1);
 
 namespace Survos\Lingua\Contracts\Util;
@@ -26,10 +27,11 @@ final class TranslatableReflector
 
         $fields = [];
         foreach ((new \ReflectionClass($class))->getProperties(\ReflectionProperty::IS_PUBLIC) as $prop) {
-            if ($prop->getAttributes(Translatable::class) !== []) {
+            if ([] !== $prop->getAttributes(Translatable::class)) {
                 $fields[] = $prop->getName();
             }
         }
+
         return self::$cache[$class] = $fields;
     }
 }

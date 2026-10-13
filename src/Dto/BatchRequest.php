@@ -1,4 +1,5 @@
 <?php
+
 declare(strict_types=1);
 
 namespace Survos\Lingua\Contracts\Dto;
@@ -54,5 +55,6 @@ final class BatchRequest
          * useful to name the translation by and the subscription is skipped.
          */
         public array $refs = [],
-    ) {}
+    ) {
+    }
 }
